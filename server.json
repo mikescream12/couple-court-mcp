@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mikescream12/couple-court",
+  "title": "Couple Court: AI Judge",
+  "description": "Playful AI judge for petty arguments: fault percentages, a funny sentence, a shareable verdict.",
+  "repository": { "url": "https://github.com/mikescream12/couple-court-mcp", "source": "github" },
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.getcouplescourt.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.getcouplescourt.com/mcp" }]
+}
