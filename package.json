@@ -1,0 +1,19 @@
+{
+  "name": "couple-court-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote MCP server for Couple Court: AI Judge (entertainment only)",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "next": "^15.5.9",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}

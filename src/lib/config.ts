@@ -1,0 +1,9 @@
+export const SITE_URL = "https://getcouplescourt.com";
+export const APP_STORE_URL = "https://apps.apple.com/us/app/couple-court-ai-judge/id6826103781";
+export const SUPPORT_EMAIL = "mike@rawbales.com";
+export const MCP_ORIGIN = process.env.NEXT_PUBLIC_MCP_ORIGIN || "https://mcp.getcouplescourt.com";
+export const DISCLAIMER = "Entertainment only. This is a playful, fictional AI verdict, not legal advice, relationship advice, or a real ruling.";
+export const SERVER_NAME = "Couple Court: AI Judge";
+export const SERVER_VERSION = "1.0.0";
+export const CASE_TYPES = ["couple", "roommate", "sibling", "groupchat", "fantasy"] as const;
+export const LIMITS = { name: 30, side: 800, topic: 100 };

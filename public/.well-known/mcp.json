@@ -1,0 +1,15 @@
+{
+  "name": "Couple Court: AI Judge",
+  "title": "Couple Court: AI Judge",
+  "description": "Free remote MCP server that gives petty arguments a funny, fictional AI verdict (fault percentages, a silly sentence, a shareable verdict card). Entertainment only, not legal or relationship advice.",
+  "version": "1.0.0",
+  "transport": { "type": "streamable-http", "url": "https://mcp.getcouplescourt.com/mcp" },
+  "authentication": { "required": false },
+  "tools": ["judge_argument", "get_app_info"],
+  "websiteUrl": "https://mcp.getcouplescourt.com",
+  "icon": "https://mcp.getcouplescourt.com/icon512.png",
+  "privacyPolicyUrl": "https://mcp.getcouplescourt.com/privacy",
+  "termsOfServiceUrl": "https://mcp.getcouplescourt.com/terms",
+  "support": { "email": "mike@rawbales.com" },
+  "provider": { "name": "Rawbales", "url": "https://getcouplescourt.com" }
+}
